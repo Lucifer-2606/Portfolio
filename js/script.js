@@ -10,7 +10,7 @@ window.onload = function () {
       loader.classList.add("onload-hidden");
       content.classList.remove("onload-hidden");
     }, 500);
-  }, 2000);
+  }, 1000);
 };
 
 // Wait for DOM to be fully loaded
@@ -199,43 +199,39 @@ document.addEventListener("DOMContentLoaded", function () {
     );
   });
 
-  // Refresh AOS to remove animation delays
-  AOS.refresh();
-
   // Work page swipper
 
   let swiper = new Swiper(".swiper", {
-    effect: "coverflow",
-    grabCursor: true,
+    slidesPerView: 1,
+    spaceBetween: 30,
+    loop: true,
+    freeMode: true,
     centeredSlides: true,
+    centeredSlidesBounds: true,
+    loopedSlides: 6,
+    initialSlide: 0,
+    slideToClickedSlide: true,
+    effect: "coverflow",
     coverflowEffect: {
       rotate: 0,
       stretch: 0,
-      depth: 100,
-      modifier: 3,
+      depth: 300,
+      modifier: 1,
       slideShadows: true,
     },
-
-    keyboard: {
-      enabled: true,
-    },
-    loop: true,
-
     breakpoints: {
-      640: {
+      1200: {
         slidesPerView: 2,
       },
+
       768: {
         slidesPerView: 1,
       },
-      1024: {
-        slidesPerView: 2,
-      },
-      1560: {
-        slidesPerView: 3,
-      },
     },
   });
+
+  // Refresh AOS to remove animation delays
+  AOS.refresh();
 });
 
 // Cursor Initialization
