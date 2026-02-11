@@ -1181,7 +1181,10 @@ input:not(:placeholder-shown)~.reset {
 
 .swiper-slide--one,
 .swiper-slide--two,
-.swiper-slide--three {
+.swiper-slide--three,
+.swiper-slide--four,
+.swiper-slide--five,
+.swiper-slide--six {
     position: relative;
     overflow: hidden;
     background: linear-gradient(to top, #0f2027, #203a4300, #2c536400);
@@ -1189,7 +1192,10 @@ input:not(:placeholder-shown)~.reset {
 
 .swiper-slide--one::before,
 .swiper-slide--two::before,
-.swiper-slide--three::before {
+.swiper-slide--three::before,
+.swiper-slide--four::before,
+.swiper-slide--five::before,
+.swiper-slide--six::before {
     content: "";
     position: absolute;
     inset: 0;
@@ -1211,6 +1217,21 @@ input:not(:placeholder-shown)~.reset {
 .swiper-slide--three::before {
     background: linear-gradient(to top, #0f2027, #203a4300, #2c536400),
         url("../assets/images/NFTX.png") no-repeat top / cover;
+}
+
+.swiper-slide--four::before {
+    background: linear-gradient(to top, #0f2027, #203a4300, #2c536400),
+        url("../assets/images/skillearn.png") no-repeat top / cover;
+}
+
+.swiper-slide--five::before {
+    background: linear-gradient(to top, #0f2027, #203a4300, #2c536400),
+        url("../assets/images/beacon.png") no-repeat top / cover;
+}
+
+.swiper-slide--six::before {
+    background: linear-gradient(to top, #0f2027, #203a4300, #2c536400),
+        url("../assets/images/cabinetmark.png") no-repeat top / cover;
 }
 
 

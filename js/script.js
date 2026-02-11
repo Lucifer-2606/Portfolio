@@ -67,7 +67,7 @@ document.addEventListener("DOMContentLoaded", function () {
   // Email JS Integration
   // Email CDK
 
-  emailjs.init("wS-fzIwk9WM1oYtQD");
+  emailjs.init("MjkUyqeEF1WISZBnDGnEI");
 
   const btn = document.getElementById("button");
   const form = document.getElementById("email-form");
@@ -108,13 +108,13 @@ document.addEventListener("DOMContentLoaded", function () {
 
   const emailError = createErrorMsg(
     emailInput,
-    "Please enter a valid email address"
+    "Please enter a valid email address",
   );
   const nameError = createErrorMsg(nameInput, "Name cannot be empty");
   const messageError = createErrorMsg(messageInput, "Message cannot be empty");
   const numberError = createErrorMsg(
     numberInput,
-    "Please enter a valid contact number"
+    "Please enter a valid contact number",
   ); // ✅ new error
 
   function validateFields(showErrors = false) {
@@ -195,7 +195,7 @@ document.addEventListener("DOMContentLoaded", function () {
         btn.value = "Send Message";
         showAlert("❌ Failed to send message. Please try again.", "red");
         console.error("EmailJS Error:", err);
-      }
+      },
     );
   });
 
@@ -208,8 +208,6 @@ document.addEventListener("DOMContentLoaded", function () {
     freeMode: true,
     centeredSlides: true,
     centeredSlidesBounds: true,
-    loopedSlides: 6,
-    initialSlide: 0,
     slideToClickedSlide: true,
     effect: "coverflow",
     coverflowEffect: {
